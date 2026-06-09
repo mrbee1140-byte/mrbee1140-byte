@@ -8,6 +8,7 @@
 
 [![Website](https://img.shields.io/badge/Website-code--lab--official.vercel.app-0066FF?style=for-the-badge&logo=vercel&logoColor=white)](https://code-lab-official.vercel.app)
 [![Facebook](https://img.shields.io/badge/Facebook-Message_us-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61589202980996)
+[![Instagram](https://img.shields.io/badge/Instagram-code.lab.official-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/code.lab.official)
 
 </div>
 
@@ -50,7 +51,7 @@
 
 <div align="center">
 
-📧 code.lab014@gmail.com · 📍 Bangkok, Thailand
+📧 code.lab014@gmail.com · 📸 [@code.lab.official](https://www.instagram.com/code.lab.official) · 📍 Bangkok, Thailand
 
 **Web Development • Backend Systems • AI Solutions**
 
