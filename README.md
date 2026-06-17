@@ -1,58 +1,36 @@
-<div align="center">
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-# 🧩 Code Lab
+## Getting Started
 
-### ไม่ใช่แค่เว็บสวย แต่คือระบบที่ทำงานแทนคุณได้
+First, run the development server:
 
-**รับพัฒนาเว็บไซต์ · ระบบหลังบ้าน · AI Solutions**
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-[![Website](https://img.shields.io/badge/Website-code--lab--official.vercel.app-0066FF?style=for-the-badge&logo=vercel&logoColor=white)](https://code-lab-official.vercel.app)
-[![Facebook](https://img.shields.io/badge/Facebook-Message_us-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61589202980996)
-[![Instagram](https://img.shields.io/badge/Instagram-code.lab.official-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/code.lab.official)
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-</div>
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
----
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## 👋 เกี่ยวกับเรา
+## Learn More
 
-เราคือทีมนักพัฒนารุ่นใหม่จากมหาวิทยาลัยชั้นนำ ที่เชื่อว่า**ซอฟต์แวร์ที่ดีเริ่มจากการฟังความต้องการจริงของลูกค้า** — ออกแบบเว็บไซต์พร้อมระบบหลังบ้านที่ช่วยให้ธุรกิจรับลูกค้า จัดการงาน และเติบโตได้จริง
+To learn more about Next.js, take a look at the following resources:
 
-- 🌐 **เว็บ + ระบบจัดการธุรกิจ** — จองคิว, สมาชิก, Dashboard
-- 🚀 **ระบบเฉพาะทาง & MVP** — สำหรับสตาร์ทอัพและงานสั่งทำ
-- 🤖 **เสริมด้วย AI** — แชทบอท, Automation, LLM
-- 💬 **คุยตรงกับทีมพัฒนา** ไม่ผ่านคนกลาง
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-## 🛠️ Tech Stack
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38BDF8?style=flat&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
+## Deploy on Vercel
 
-## 🌟 ผลงานเด่น
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-| Project | ประเภท | รายละเอียด |
-|---------|--------|-----------|
-| 💚 **Press Care** | HealthTech · AI | AI ดูแลผู้ป่วยติดเตียง + แผลกดทับ พร้อม Care Guide |
-| 🩺 **CareGo** | HealthTech | แพลตฟอร์มจอง patient companion ในโรงพยาบาล |
-| 🌾 **Straw-daily** | Sustainable | บรรจุภัณฑ์รักษ์โลกจากฟาง — ย่อยสลาย/ปลูกต่อได้ |
-
-> ดูผลงานทั้งหมดได้ที่ 👉 [code-lab-official.vercel.app](https://code-lab-official.vercel.app/#portfolio)
-
-## 📬 ติดต่อเรา
-
-ทักมาบอกเราแค่ 3 อย่าง: **ธุรกิจอะไร / อยากได้ระบบแบบไหน / งบประมาณคร่าวๆ**
-เราช่วยประเมินแนวทางให้ฟรี — ไม่มีค่าใช้จ่าย ไม่ต้องตัดสินใจวันนี้ 💙
-
-<div align="center">
-
-📧 code.lab014@gmail.com · 📸 [@code.lab.official](https://www.instagram.com/code.lab.official) · 📍 Bangkok, Thailand
-
-**Web Development • Backend Systems • AI Solutions**
-
-</div>
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
